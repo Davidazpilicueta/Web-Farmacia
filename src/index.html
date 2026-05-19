@@ -1,0 +1,902 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Farmacia Vero Salvador — Tu farmacia de confianza en Zaragoza. Medicamentos, asesoramiento farmacéutico personalizado, dermofarmacia, nutrición y mucho más.">
+  <meta name="keywords" content="farmacia, zaragoza, medicamentos, dermofarmacia, salud, bienestar, parafarmacia">
+  <meta name="author" content="Farmacia Vero Salvador">
+  <meta property="og:title" content="Farmacia Vero Salvador | Tu Salud, Nuestra Prioridad">
+  <meta property="og:description"
+    content="Farmacia de confianza en Zaragoza con atención farmacéutica personalizada y productos de calidad.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.farmaciaverosalvador.com/">
+  <title>Farmacia Vero Salvador | Tu Salud, Nuestra Prioridad</title>
+
+  <!-- Google Fonts — Preconnect para performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Open+Sans:wght@300;400;600&display=swap"
+    rel="stylesheet">
+
+  <!-- Lottie -->
+  <script src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.9.14/dist/dotlottie-wc.js" type="module"></script>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+  <!-- ════════════════════════════════════════
+       HEADER / NAVEGACIÓN
+       ════════════════════════════════════════ -->
+  <header class="header" id="header">
+    <div class="container header__container">
+
+      <!-- Logo -->
+      <a href="#inicio" class="header__logo-link" aria-label="Farmacia Vero Salvador — Inicio">
+        <img src="images/LogoFarmaciaVero.png" alt="Farmacia Vero Salvador" class="header__logo-img">
+      </a>
+
+      <!-- Navegación principal -->
+      <nav class="header__nav" id="mainNav" aria-label="Menú principal">
+        <ul class="header__nav-list" role="list">
+          <li><a href="#inicio" class="header__nav-link">Inicio</a></li>
+          <li><a href="equipo.html" class="header__nav-link">Nuestro Equipo</a></li>
+          <li><a href="servicios.html" class="header__nav-link">Servicios</a></li>
+          <li><a href="#galeria" class="header__nav-link">Galería</a></li>
+          <li><a href="blog.html" class="header__nav-link">Blog</a></li>
+          <li><a href="#contacto" class="header__nav-link">Contacto</a></li>
+          <li><a href="https://tienda.farmaciaverosalvador.com/" class="header__nav-link header__nav-link--shop"
+              target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M19 6h-2c0-2.21-1.79-4-4-4S9 3.79 9 6H7c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-7-2c1.1 0 2 .9 2 2H10c0-1.1.9-2 2-2zm5 14H7V8h2v2c0 .55.45 1 1 1s1-.45 1-1V8h4v2c0 .55.45 1 1 1s1-.45 1-1V8h2v12z" />
+              </svg>
+              Tienda Online
+            </a></li>
+        </ul>
+      </nav>
+
+      <!-- Redes sociales + Teléfono (desktop) -->
+      <div class="header__contact-quick">
+        <div class="header__social-links">
+          <a href="https://www.instagram.com/farmaciaverosalvador" class="header__social-link" aria-label="Instagram"
+            target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+            </svg>
+          </a>
+          <a href="https://www.facebook.com/farmaciaverosalvador" class="header__social-link" aria-label="Facebook"
+            target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+            </svg>
+          </a>
+        </div>
+        <span class="header__phone">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.27-.27.67-.36 1-.24 1.1.37 2.3.57 3.6.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1C10.6 21 3 13.4 3 4c0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02L6.6 10.8z" />
+          </svg>
+          +34 976 753 724
+        </span>
+      </div>
+
+      <!-- Botón hamburguesa (mobile) -->
+      <button class="header__hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false"
+        aria-controls="mainNav">
+        <span class="header__hamburger-line" aria-hidden="true"></span>
+        <span class="header__hamburger-line" aria-hidden="true"></span>
+        <span class="header__hamburger-line" aria-hidden="true"></span>
+      </button>
+
+    </div>
+  </header>
+
+
+  <!-- ════════════════════════════════════════
+       HERO SECTION
+       ════════════════════════════════════════ -->
+  <section class="hero" id="inicio" aria-label="Inicio">
+
+    <div class="container hero__container">
+
+      <!-- Contenido principal -->
+      <div class="hero__content animate-fade-up">
+        <h1 class="hero__title">
+          Tu Salud,<br>
+          <span class="highlight">Nuestra Prioridad</span>
+        </h1>
+        <p class="hero__subtitle">
+          Atención farmacéutica personalizada, productos de la máxima calidad y el
+          mejor asesoramiento profesional para tu bienestar y el de tu familia.
+        </p>
+        <div class="hero__cta">
+          <a href="https://tienda.farmaciaverosalvador.com/" class="btn btn--primary" target="_blank"
+            rel="noopener noreferrer" style="padding: 6px 12px; font-size: 15px; border-radius: 6px;">
+            Visitar la Tienda Online
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+              <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3" />
+            </svg>
+          </a>
+          <div style="
+            background: #F9BDD0;
+            border: 2px solid #000;
+            padding: 12px 16px;
+            transform: rotate(-2.5deg);
+            box-shadow: 3px 4px 10px rgba(0,0,0,0.13);
+            font-family: var(--font-heading);
+            font-size: var(--font-size-sm);
+            font-weight: var(--font-weight-semibold);
+            color: #6B0F35;
+            line-height: 1.45;
+            max-width: 145px;
+            flex-shrink: 0;
+            align-self: center;
+          ">
+            ¡Compra Online<br>y Recoge en Tienda!
+          </div>
+        </div>
+      </div>
+
+      <!-- Elemento visual derecho -->
+      <div class="hero__visual animate-fade-in">
+        <div class="hero__cross-container">
+          <div class="hero__cross-bg" aria-hidden="true"></div>
+          <div class="hero__cross-ring" aria-hidden="true"></div>
+
+          <div class="hero__cross-content">
+
+            <!-- Logo -->
+            <img src="images/LogoFarmaciaVero.png" alt="Farmacia Vero Salvador" class="hero__circle-logo">
+
+            <!-- Dirección -->
+            <p class="hero__circle-address">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+              </svg>
+              Av. de R. Sainz de Varanda, 26, local, 50009 Zaragoza
+            </p>
+
+            <div class="hero__circle-divider" aria-hidden="true"></div>
+
+            <!-- Horario -->
+            <div class="hero__schedule">
+              <h3 class="hero__schedule-title">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23L13 13.5V7z" />
+                </svg>
+                Horario
+              </h3>
+              <table class="hero__schedule-table">
+                <tbody>
+                  <tr>
+                    <td class="hero__schedule-day">Lun – Vie</td>
+                    <td class="hero__schedule-hours">09:30 – 13:30</td>
+                  </tr>
+                  <tr>
+                    <td></td>
+                    <td class="hero__schedule-hours">16:30 – 20:00</td>
+                  </tr>
+                  <tr class="hero__schedule-sep">
+                    <td class="hero__schedule-day">Sábado</td>
+                    <td class="hero__schedule-hours">09:30 – 13:30</td>
+                  </tr>
+                  <tr class="hero__schedule-sep">
+                    <td class="hero__schedule-day">Domingo</td>
+                    <td class="hero__schedule-hours hero__schedule-closed">Cerrado</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Flecha scroll -->
+    <a href="#sobre-nosotros" class="hero__scroll" aria-label="Ir a Sobre Nosotros">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z" />
+      </svg>
+    </a>
+
+  </section>
+
+
+  <!-- ════════════════════════════════════════
+       SOBRE NOSOTROS
+       ════════════════════════════════════════ -->
+  <section class="about section" id="sobre-nosotros">
+    <div class="container about__container">
+
+      <!-- Imagen / Placeholder visual -->
+      <div class="about__image-wrapper animate-fade-right">
+        <img src="images/PrincipalFarma.webp" alt="Interior de la Farmacia Vero Salvador" class="about__img">
+      </div>
+
+      <!-- Contenido de texto -->
+      <div class="about__content animate-fade-left">
+        <h2 class="section__title">
+          Una farmacia con<br>
+          <span class="highlight">historia y compromiso</span>
+        </h2>
+        <p class="about__text">
+          Farmacia Vero Salvador es un espacio de salud y bienestar ubicado en el corazón de Zaragoza,
+          comprometida desde hace más de 15 años con ofrecer atención farmacéutica de la más alta calidad.
+        </p>
+        <p class="about__text">
+          Nuestro equipo de profesionales altamente cualificados está preparado para asesorarte en
+          medicamentos, cuidado de la piel, salud oral, nutrición y mucho más. Tu bienestar es nuestra
+          razón de ser, y lo demostramos en cada consulta.
+        </p>
+
+        <ul class="about__values" role="list">
+          <li class="about__value-item">
+            <span class="about__value-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" />
+              </svg>
+            </span>
+            Atención personalizada
+          </li>
+          <li class="about__value-item">
+            <span class="about__value-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+              </svg>
+            </span>
+            Calidad garantizada
+          </li>
+          <li class="about__value-item">
+            <span class="about__value-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M17.5 4.5c-1.95 0-4.05.4-5.5 1.5-1.45-1.1-3.55-1.5-5.5-1.5-1.45 0-2.99.22-4.28.79C1.49 5.62 1 6.33 1 7.14v11.28c0 1.3 1.22 2.26 2.48 1.94.98-.25 2.02-.36 3.02-.36 1.56 0 3.22.26 4.56.92.6.3 1.28.3 1.87 0 1.34-.67 3-.92 4.56-.92 1 0 2.04.11 3.02.36 1.26.32 2.48-.64 2.48-1.94V7.14c0-.81-.49-1.52-1.22-1.85-1.28-.57-2.82-.79-4.27-.79zm3 15.5c0 .55-.45.96-.99.88-.7-.1-1.35-.16-2.01-.16-1.57 0-3.33.33-4.5.99V7.71c1.17-.66 2.93-.99 4.5-.99.74 0 1.49.08 2.16.24.47.11.84.52.84 1v12.04z" />
+              </svg>
+            </span>
+            Profesionales titulados
+          </li>
+          <li class="about__value-item">
+            <span class="about__value-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 4l6 2.67V11c0 3.66-2.44 7.07-6 8.1-3.56-1.04-6-4.44-6-8.1V7.67L12 5z" />
+              </svg>
+            </span>
+            Asesoramiento experto
+          </li>
+        </ul>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ════════════════════════════════════════
+       SERVICIOS
+       ════════════════════════════════════════ -->
+  <section class="services section section--bg" id="servicios">
+    <div class="container">
+
+      <header class="section__header animate-fade-up">
+        <h2 class="section__title">
+          Todo lo que necesitas<br>
+          <span class="highlight">para tu salud</span>
+        </h2>
+        <p class="section__subtitle">
+          Ponemos a tu disposición una amplia gama de servicios farmacéuticos
+          especializados, con el respaldo de un equipo de profesionales siempre a tu lado.
+        </p>
+      </header>
+
+      <div class="services__grid">
+
+        <!-- 1. Medicamentos -->
+        <article class="service-card animate-fade-up">
+          <div class="service-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M4.22 11.29l6.07-6.07a5 5 0 0 1 7.07 7.07L11.29 18.36a5 5 0 0 1-7.07-7.07zm2.83 1.42a3 3 0 0 0 4.24 4.24l1.06-1.06-4.24-4.24-1.06 1.06zm1.42-1.42 4.24 4.24 1.06-1.06-4.24-4.24-1.06 1.06z" />
+            </svg>
+          </div>
+          <h3 class="service-card__title">Venta de Medicamentos</h3>
+          <p class="service-card__desc">
+            Amplio stock de medicamentos con y sin receta, con asesoramiento
+            profesional para garantizar el uso correcto y seguro.
+          </p>
+        </article>
+
+        <!-- 2. Asesoramiento -->
+        <article class="service-card animate-fade-up">
+          <div class="service-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-2 12H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z" />
+            </svg>
+          </div>
+          <h3 class="service-card__title">Asesoramiento Farmacéutico</h3>
+          <p class="service-card__desc">
+            Consulta personalizada con nuestros farmacéuticos para resolver dudas
+            sobre medicamentos, interacciones y tratamientos.
+          </p>
+        </article>
+
+        <!-- 3. Dermofarmacia -->
+        <article class="service-card animate-fade-up">
+          <div class="service-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M7 20l.94-2.06L10 17l-2.06-.94L7 14l-.94 2.06L4 17l2.06.94L7 20zm10-8 1.25-2.75L21 8l-2.75-1.25L17 4l-1.25 2.75L13 8l2.75 1.25L17 12zm-5 0 .63-1.38L14 10l-1.38-.63L12 8l-.63 1.38L10 10l1.38.63L12 12z" />
+            </svg>
+          </div>
+          <h3 class="service-card__title">Dermofarmacia y Cosmética</h3>
+          <p class="service-card__desc">
+            Productos dermatológicos de alta gama y consejo experto para el cuidado
+            personalizado de tu piel, cabello y cuerpo.
+          </p>
+        </article>
+
+        <!-- 4. Salud Oral -->
+        <article class="service-card animate-fade-up">
+          <div class="service-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M19.07 4.93A10 10 0 0 0 4.93 19.07 10 10 0 0 0 19.07 4.93zM12 20a8 8 0 1 1 0-16 8 8 0 0 1 0 16zm1-8h3v-2h-3V7h-2v3H8v2h3v3h2v-3z" />
+            </svg>
+          </div>
+          <h3 class="service-card__title">Salud Oral</h3>
+          <p class="service-card__desc">
+            Asesoramiento en higiene bucodental, productos para encías sensibles
+            y pastas dentales con formulaciones especializadas.
+          </p>
+        </article>
+
+        <!-- 5. Nutrición -->
+        <article class="service-card animate-fade-up">
+          <div class="service-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M18.06 22.99h1.66c.84 0 1.53-.64 1.63-1.46L23 5.05h-5V1h-1.97v4.05h-4.97l.3 2.34c1.71.47 3.31 1.32 4.27 2.26 1.44 1.42 2.43 2.89 2.43 5.29v8.05zM1 21.99V21h15.03v.99c0 .55-.45 1-1.01 1H2.01c-.56 0-1.01-.45-1.01-1zm15.03-7c0-8-15.03-8-15.03 0h15.03zM1.02 17h15v2H1.02v-2z" />
+            </svg>
+          </div>
+          <h3 class="service-card__title">Nutrición y Dietética</h3>
+          <p class="service-card__desc">
+            Complementos alimenticios, proteínas, vitaminas y planes nutricionales
+            con orientación de nuestros especialistas.
+          </p>
+        </article>
+
+        <!-- 6. Presión Arterial -->
+        <article class="service-card animate-fade-up">
+          <div class="service-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35zM3.5 13H5l2-4.5 2 7.5 2-6 1.5 3H21v-2H13.5L12 8.5l-2 6-2-7.5L6 10.5H2v2.5z" />
+            </svg>
+          </div>
+          <h3 class="service-card__title">Control de Presión Arterial</h3>
+          <p class="service-card__desc">
+            Medición gratuita de presión arterial y glucemia en farmacia,
+            con seguimiento y orientación por nuestro equipo.
+          </p>
+        </article>
+
+        <!-- 7. Vacunación -->
+        <article class="service-card animate-fade-up">
+          <div class="service-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="m 18.5 1.7-1.8 1.8 1.2 1.2-3.5 3.5-1.2-1.2-1.8 1.8 1.2 1.2-7 7 1.4 1.4 1.1-1.1 1.5 1.5-1.4 1.4 1.4 1.4 1.4-1.4 1.5 1.5-1.1 1.1 1.4 1.4 7-7 1.2 1.2 1.8-1.8-1.2-1.2 3.5-3.5 1.2 1.2 1.8-1.8-4.4-4.4-1.2 1.2-3.5-3.5 1.2-1.2-4.4-4.4zm-3.6 8.5 2 2-5.5 5.5-2-2z" />
+            </svg>
+          </div>
+          <h3 class="service-card__title">Servicio de Vacunación</h3>
+          <p class="service-card__desc">
+            Vacunas de gripe, viaje y otras disponibles en farmacia, con información
+            actualizada sobre calendarios vacunales oficiales.
+          </p>
+        </article>
+
+        <!-- 8. Ortopedia -->
+        <article class="service-card animate-fade-up">
+          <div class="service-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 3c-4.97 0-9 4.03-9 9s4.03 9 9 9 9-4.03 9-9-4.03-9-9-9zm0 16c-3.86 0-7-3.14-7-7s3.14-7 7-7 7 3.14 7 7-3.14 7-7 7zm1-7h3v-2h-3V7h-2v3H8v2h3v3h2v-3z" />
+            </svg>
+          </div>
+          <h3 class="service-card__title">Productos Ortopédicos</h3>
+          <p class="service-card__desc">
+            Fajas, muñequeras, plantillas, bastones y artículos ortopédicos de
+            calidad para mejorar tu movilidad y bienestar.
+          </p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ════════════════════════════════════════
+       TIENDA ONLINE
+       ════════════════════════════════════════ -->
+  <section class="shop-promo section" id="tienda">
+    <div class="container">
+      <div class="shop-promo__inner">
+
+        <!-- Contenido izquierdo -->
+        <div class="animate-fade-right">
+          <h2 class="shop-promo__title">
+            Tu farmacia,<br>
+            <span class="highlight">también desde casa</span>
+          </h2>
+
+          <p class="shop-promo__text">
+            Accede a nuestro catálogo completo de medicamentos, parafarmacia, dermofarmacia,
+            nutrición, cuidado del bebé y mucho más. Mismo asesoramiento, mismos precios,
+            desde donde quieras.
+          </p>
+
+          <div class="shop-promo__benefits">
+            <div class="shop-promo__benefit">
+              <div class="shop-promo__benefit-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M20 8h-3V4H3c-1.1 0-2 .9-2 2v11h2c0 1.66 1.34 3 3 3s3-1.34 3-3h6c0 1.66 1.34 3 3 3s3-1.34 3-3h2v-5l-3-4zM6 18.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm13.5-9l1.96 2.5H17V9.5h2.5zm-1.5 9c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z" />
+                </svg>
+              </div>
+              <div>
+                <strong class="shop-promo__benefit-title">Envío a domicilio</strong>
+                <span class="shop-promo__benefit-text">Gratis a partir de 65 € · Entrega en 24–48 h</span>
+              </div>
+            </div>
+            <div class="shop-promo__benefit">
+              <div class="shop-promo__benefit-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                </svg>
+              </div>
+              <div>
+                <strong class="shop-promo__benefit-title">Recogida en farmacia</strong>
+                <span class="shop-promo__benefit-text">Gratis · Disponible en pocas horas</span>
+              </div>
+            </div>
+            <div class="shop-promo__benefit">
+              <div class="shop-promo__benefit-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z" />
+                </svg>
+              </div>
+              <div>
+                <strong class="shop-promo__benefit-title">Pago 100 % seguro</strong>
+                <span class="shop-promo__benefit-text">Farmacia oficial registrada en España</span>
+              </div>
+            </div>
+          </div>
+
+          <a href="https://tienda.farmaciaverosalvador.com/" class="btn btn--primary btn--large shop-promo__cta"
+            target="_blank" rel="noopener noreferrer">
+            Visitar la Tienda Online
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+              <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3" />
+            </svg>
+          </a>
+        </div>
+
+        <!-- Lottie visual derecha -->
+        <div class="shop-promo__visual animate-fade-left"
+          style="display:flex; align-items:center; justify-content:center;">
+          <dotlottie-wc src="https://lottie.host/958f97f3-593b-451c-a9d1-a5f09943accb/2mjmI3Lh1T.lottie"
+            style="width:340px; height:340px;" autoplay loop>
+          </dotlottie-wc>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ════════════════════════════════════════
+       GALERÍA
+       ════════════════════════════════════════ -->
+  <section class="gallery section" id="galeria">
+    <div class="container">
+
+      <header class="section__header animate-fade-up">
+        <h2 class="section__title">
+          Conoce<br>
+          <span class="highlight">nuestras instalaciones</span>
+        </h2>
+        <p class="section__subtitle">
+          Un espacio moderno, accesible y pensado para ofrecerte la mejor experiencia.
+        </p>
+      </header>
+
+      <!-- Grid de imágenes -->
+      <div class="gallery__grid" role="list">
+
+        <!-- Item 1 -->
+        <div class="gallery__item animate-fade-up" data-caption="Farmacia Vero Salvador" role="listitem">
+          <img src="images/Inst1.webp" alt="Farmacia Vero Salvador" class="gallery__img">
+          <div class="gallery__overlay" aria-hidden="true">
+            <span class="gallery__zoom">+</span>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="gallery__item animate-fade-up" data-caption="Instalaciones de la farmacia" role="listitem">
+          <img src="images/Inst2.webp" alt="Instalaciones de la farmacia" class="gallery__img">
+          <div class="gallery__overlay" aria-hidden="true">
+            <span class="gallery__zoom">+</span>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="gallery__item animate-fade-up" data-caption="Zona de atención al cliente" role="listitem">
+          <img src="images/Inst3.webp" alt="Zona de atención al cliente" class="gallery__img">
+          <div class="gallery__overlay" aria-hidden="true">
+            <span class="gallery__zoom">+</span>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="gallery__item animate-fade-up" data-caption="Nuestras instalaciones" role="listitem">
+          <img src="images/Inst4.webp" alt="Nuestras instalaciones" class="gallery__img">
+          <div class="gallery__overlay" aria-hidden="true">
+            <span class="gallery__zoom">+</span>
+          </div>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="gallery__item animate-fade-up" data-caption="Interior de la farmacia" role="listitem">
+          <img src="images/Inst5.webp" alt="Interior de la farmacia" class="gallery__img">
+          <div class="gallery__overlay" aria-hidden="true">
+            <span class="gallery__zoom">+</span>
+          </div>
+        </div>
+
+        <!-- Item 6 -->
+        <div class="gallery__item animate-fade-up" data-caption="Zona de productos" role="listitem">
+          <img src="images/Inst6.webp" alt="Zona de productos" class="gallery__img">
+          <div class="gallery__overlay" aria-hidden="true">
+            <span class="gallery__zoom">+</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ════════════════════════════════════════
+       CONTACTO
+       ════════════════════════════════════════ -->
+  <section class="contact section section--bg" id="contacto">
+    <div class="container contact__container">
+
+      <!-- Info de contacto -->
+      <div class="contact__info animate-fade-right">
+        <span class="section__label">Contacto</span>
+        <h2 class="section__title">
+          ¿Cómo podemos<br>
+          <span class="highlight">ayudarte?</span>
+        </h2>
+
+        <div class="contact__details">
+
+          <div class="contact__item">
+            <div class="contact__item-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+              </svg>
+            </div>
+            <div class="contact__item-text">
+              <strong>Dirección</strong>
+              <span> Av. de R. Sainz de Varanda, 26, local, 50009 Zaragoza</span>
+            </div>
+          </div>
+
+          <div class="contact__item">
+            <div class="contact__item-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.27-.27.67-.36 1-.24 1.1.37 2.3.57 3.6.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1C10.6 21 3 13.4 3 4c0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02L6.6 10.8z" />
+              </svg>
+            </div>
+            <div class="contact__item-text">
+              <strong>Teléfono</strong>
+              <span><a href="tel:+34976753724">+34 976 753 724</a></span>
+            </div>
+          </div>
+
+          <div class="contact__item">
+            <div class="contact__item-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z" />
+              </svg>
+            </div>
+            <div class="contact__item-text">
+              <strong>Email</strong>
+              <span><a href="mailto:info@farmaciaverosalvador.com">info@farmaciaverosalvador.com</a></span>
+            </div>
+          </div>
+
+          <div class="contact__item">
+            <div class="contact__item-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23L13 13.5V7z" />
+              </svg>
+            </div>
+            <div class="contact__item-text">
+              <strong>Horario</strong>
+              <span>Lun–Vie: 09:30–13:30 / 16:30–20:00</span>
+              <span>Sábado: 09:30–13:30</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Redes sociales -->
+        <div class="contact__social">
+          <a href="https://www.instagram.com/farmaciaverosalvador" class="contact__social-link"
+            aria-label="Instagram de Farmacia Vero Salvador" rel="noopener noreferrer" target="_blank">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+            </svg>
+          </a>
+          <a href="https://www.facebook.com/farmaciaverosalvador" class="contact__social-link"
+            aria-label="Facebook de Farmacia Vero Salvador" rel="noopener noreferrer" target="_blank">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Formulario de contacto -->
+      <div class="contact__form-wrapper animate-fade-left">
+        <form class="contact__form" id="contactForm" novalidate aria-label="Formulario de contacto">
+
+          <div class="form-group">
+            <label for="name" class="form-label">Nombre completo <span aria-hidden="true">*</span></label>
+            <input type="text" id="name" name="name" class="form-input" placeholder="Tu nombre y apellidos"
+              autocomplete="name" required aria-required="true" aria-describedby="nameError">
+            <span class="form-error" id="nameError" role="alert" aria-live="polite"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="email" class="form-label">Correo electrónico <span aria-hidden="true">*</span></label>
+            <input type="email" id="email" name="email" class="form-input" placeholder="tu@email.com"
+              autocomplete="email" required aria-required="true" aria-describedby="emailError">
+            <span class="form-error" id="emailError" role="alert" aria-live="polite"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="phone" class="form-label">Teléfono <span
+                style="color:var(--color-text-muted);font-weight:400">(opcional)</span></label>
+            <input type="tel" id="phone" name="phone" class="form-input" placeholder="600 000 000" autocomplete="tel"
+              aria-describedby="phoneError">
+            <span class="form-error" id="phoneError" role="alert" aria-live="polite"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="message" class="form-label">Mensaje <span aria-hidden="true">*</span></label>
+            <textarea id="message" name="message" class="form-input form-textarea"
+              placeholder="¿En qué podemos ayudarte?" rows="5" required aria-required="true"
+              aria-describedby="messageError"></textarea>
+            <span class="form-error" id="messageError" role="alert" aria-live="polite"></span>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--full form-submit">
+            Enviar Mensaje
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M22 2L11 13" />
+              <path d="M22 2L15 22 11 13 2 9z" />
+            </svg>
+          </button>
+
+        </form>
+      </div>
+
+    </div>
+
+    <!-- Mapa Google Maps -->
+    <div class="contact__map" aria-label="Mapa de ubicación de la farmacia">
+      <iframe src="https://maps.google.com/maps?q=Zaragoza+España&output=embed&z=14"
+        title="Mapa de Farmacia Vero Salvador en Zaragoza" loading="lazy" allowfullscreen
+        referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+
+  </section>
+
+
+  <!-- ════════════════════════════════════════
+       FOOTER
+       ════════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer__main">
+      <div class="container footer__grid">
+
+        <!-- Columna 1: Marca -->
+        <div class="footer__brand">
+          <div class="footer__logo">
+            <img src="images/LogoFarmaciaVero.png" alt="Farmacia Vero Salvador" class="footer__logo-img">
+          </div>
+          <p class="footer__desc">
+            Tu farmacia de confianza en Zaragoza desde 2009. Atención personalizada
+            y productos de calidad para toda la familia.
+          </p>
+          <div class="footer__social">
+            <a href="https://www.instagram.com/farmaciaverosalvador" class="footer__social-link" aria-label="Instagram"
+              rel="noopener noreferrer" target="_blank">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+              </svg>
+            </a>
+            <a href="https://www.facebook.com/farmaciaverosalvador" class="footer__social-link" aria-label="Facebook"
+              rel="noopener noreferrer" target="_blank">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Columna 2: Navegación -->
+        <nav aria-label="Navegación footer">
+          <h3 class="footer__col-title">Navegación</h3>
+          <ul class="footer__nav-list" role="list">
+            <li><a href="#inicio" class="footer__nav-link">Inicio</a></li>
+            <li><a href="#sobre-nosotros" class="footer__nav-link">Sobre Nosotros</a></li>
+            <li><a href="#servicios" class="footer__nav-link">Servicios</a></li>
+            <li><a href="#galeria" class="footer__nav-link">Galería</a></li>
+            <li><a href="#contacto" class="footer__nav-link">Contacto</a></li>
+            <li><a href="https://tienda.farmaciaverosalvador.com/" class="footer__nav-link" target="_blank"
+                rel="noopener noreferrer">Tienda Online ↗</a></li>
+          </ul>
+        </nav>
+
+        <!-- Columna 3: Servicios -->
+        <div>
+          <h3 class="footer__col-title">Servicios</h3>
+          <ul class="footer__nav-list" role="list">
+            <li><span class="footer__nav-link">Medicamentos</span></li>
+            <li><span class="footer__nav-link">Asesoramiento</span></li>
+            <li><span class="footer__nav-link">Dermofarmacia</span></li>
+            <li><span class="footer__nav-link">Salud Oral</span></li>
+            <li><span class="footer__nav-link">Nutrición</span></li>
+            <li><span class="footer__nav-link">Ortopedia</span></li>
+          </ul>
+        </div>
+
+        <!-- Columna 4: Contacto -->
+        <address style="font-style:normal">
+          <h3 class="footer__col-title">Contacto</h3>
+          <div class="footer__contact-info">
+            <div class="footer__contact-item">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+              </svg>
+              <p>C/ Ejemplo 42, 50001 Zaragoza</p>
+            </div>
+            <div class="footer__contact-item">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.27-.27.67-.36 1-.24 1.1.37 2.3.57 3.6.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1C10.6 21 3 13.4 3 4c0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02L6.6 10.8z" />
+              </svg>
+              <p><a href="tel:+34976753724">+34 976 753 724</a></p>
+            </div>
+            <div class="footer__contact-item">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z" />
+              </svg>
+              <p><a href="mailto:info@farmaciaverosalvador.com">info@farmaciaverosalvador.com</a></p>
+            </div>
+            <div class="footer__contact-item">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23L13 13.5V7z" />
+              </svg>
+              <p>Lun–Vie: 09:30–13:30 / 16:30–20:00<br>Sáb: 09:30–13:30</p>
+            </div>
+          </div>
+        </address>
+
+      </div>
+    </div>
+
+    <!-- Footer bottom -->
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p class="footer__copyright">
+          &copy; <span id="currentYear">2024</span> Farmacia Vero Salvador. Todos los derechos reservados.
+        </p>
+        <nav class="footer__legal" aria-label="Enlaces legales">
+          <a href="#">Política de Privacidad</a>
+          <a href="#">Aviso Legal</a>
+          <a href="#">Política de Cookies</a>
+        </nav>
+      </div>
+    </div>
+
+  </footer>
+
+
+  <!-- ════════════════════════════════════════
+       BOTÓN SCROLL TO TOP
+       ════════════════════════════════════════ -->
+  <button class="scroll-top" id="scrollTop" aria-label="Volver al inicio de la página">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6z" />
+    </svg>
+  </button>
+
+
+  <!-- ════════════════════════════════════════
+       MODAL / LIGHTBOX GALERÍA
+       ════════════════════════════════════════ -->
+  <div class="gallery-modal" id="galleryModal" role="dialog" aria-modal="true" aria-label="Imagen de galería ampliada"
+    hidden tabindex="-1">
+    <button class="gallery-modal__close" id="modalClose" aria-label="Cerrar imagen">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M18 6L6 18M6 6l12 12" />
+      </svg>
+    </button>
+    <button class="gallery-modal__prev" id="modalPrev" aria-label="Imagen anterior">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+        <path d="M15 18l-6-6 6-6" />
+      </svg>
+    </button>
+    <button class="gallery-modal__next" id="modalNext" aria-label="Imagen siguiente">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+        <path d="M9 18l6-6-6-6" />
+      </svg>
+    </button>
+    <div class="gallery-modal__content">
+      <img src="" alt="" class="gallery-modal__img" id="modalImg">
+    </div>
+  </div>
+
+
+  <!-- ════════════════════════════════════════
+       SCRIPTS
+       ════════════════════════════════════════ -->
+  <script src="js/navigation.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/form.js"></script>
+  <script src="js/main.js"></script>
+
+  <!-- Año dinámico en footer -->
+  <script>
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+
+</html>

@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Conoce al equipo de Farmacia Vero Salvador: profesionales farmacéuticas comprometidas con tu salud en Zaragoza.">
+  <title>Nuestro Equipo | Farmacia Vero Salvador</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Open+Sans:wght@300;400;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <style>
+    /* ─── OVERRIDES PÁGINA EQUIPO ─── */
+
+    .team-grid {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      width: 90%;
+      max-width: none;
+      margin: 0;
+      gap: var(--space-6);
+    }
+
+    /* Tarjeta horizontal: foto izquierda, texto derecha */
+    .team-card {
+      border-radius: 0;
+      width: 100%;
+      display: flex;
+      flex-direction: row;
+      min-height: 200px;
+    }
+
+    .team-card__avatar {
+      width: 220px;
+      min-width: 220px;
+      height: auto;
+      flex-shrink: 0;
+    }
+
+    .team-card__content {
+      padding: 28px 36px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 6px;
+      flex: 1;
+    }
+
+    .team-card__role {
+      margin-bottom: 2px;
+    }
+
+    .team-card__name {
+      margin-bottom: 4px;
+    }
+
+    .team-card__university {
+      margin-bottom: 10px;
+    }
+
+    .team-card__bio {
+      margin-bottom: 0;
+    }
+
+    /* Animación de entrada pronunciada */
+    .team-card.animate-fade-up {
+      transform: translateY(70px);
+      transition: opacity 0.85s cubic-bezier(0.16, 1, 0.3, 1),
+                  transform 0.85s cubic-bezier(0.16, 1, 0.3, 1),
+                  box-shadow 0.3s ease;
+    }
+
+    .team-card.animate-fade-up.visible {
+      transform: translateY(0);
+    }
+
+    /* Filosofía de trabajo: sin fondo verde */
+    .team-values-block {
+      background: var(--color-white);
+      border: 2px solid var(--color-gray-200);
+    }
+
+    .team-values-block__title {
+      color: var(--color-text-primary);
+    }
+
+    .team-values-block__subtitle {
+      color: var(--color-text-secondary);
+    }
+
+    .team-values-item__icon {
+      background: var(--color-primary-pale);
+      color: var(--color-primary);
+    }
+
+    .team-values-item__title {
+      color: var(--color-text-primary);
+    }
+
+    .team-values-item__text {
+      color: var(--color-text-secondary);
+    }
+
+    /* ── RESPONSIVE EQUIPO ── */
+
+    /* Tablet: ancho completo */
+    @media (max-width: 1024px) {
+      .team-grid {
+        width: 100%;
+      }
+    }
+
+    /* Móvil: tarjeta vertical (foto arriba, texto abajo) */
+    @media (max-width: 768px) {
+      .team-grid {
+        width: 100%;
+        gap: var(--space-5);
+      }
+
+      .team-card {
+        flex-direction: column;
+        min-height: unset;
+      }
+
+      .team-card__avatar {
+        width: 100%;
+        min-width: unset;
+        height: 180px;
+      }
+
+      .team-card__content {
+        padding: 20px 20px 24px;
+      }
+    }
+
+    /* Pequeño móvil */
+    @media (max-width: 480px) {
+      .team-card__avatar {
+        height: 150px;
+      }
+
+      .team-card__content {
+        padding: 16px;
+      }
+
+      .team-values-block__grid {
+        grid-template-columns: 1fr 1fr;
+        gap: var(--space-4);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ════════════════════════════════════════
+       HEADER
+       ════════════════════════════════════════ -->
+  <header class="header" id="header">
+    <div class="container header__container">
+
+      <a href="index.html" class="header__logo-link" aria-label="Farmacia Vero Salvador — Inicio">
+        <img src="images/LogoFarmaciaVero.png" alt="Farmacia Vero Salvador" class="header__logo-img">
+      </a>
+
+      <nav class="header__nav" id="mainNav" aria-label="Menú principal">
+        <ul class="header__nav-list" role="list">
+          <li><a href="index.html" class="header__nav-link">Inicio</a></li>
+          <li><a href="equipo.html" class="header__nav-link">Nuestro Equipo</a></li>
+          <li><a href="servicios.html" class="header__nav-link">Servicios</a></li>
+          <li><a href="index.html#galeria" class="header__nav-link">Galería</a></li>
+          <li><a href="blog.html" class="header__nav-link">Blog</a></li>
+          <li><a href="index.html#contacto" class="header__nav-link">Contacto</a></li>
+          <li><a href="https://tienda.farmaciaverosalvador.com/" class="header__nav-link header__nav-link--shop"
+              target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M19 6h-2c0-2.21-1.79-4-4-4S9 3.79 9 6H7c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-7-2c1.1 0 2 .9 2 2H10c0-1.1.9-2 2-2zm5 14H7V8h2v2c0 .55.45 1 1 1s1-.45 1-1V8h4v2c0 .55.45 1 1 1s1-.45 1-1V8h2v12z" />
+              </svg>
+              Tienda Online
+            </a></li>
+        </ul>
+      </nav>
+
+      <div class="header__contact-quick">
+        <div class="header__social-links">
+          <a href="https://www.instagram.com/farmaciaverosalvador" class="header__social-link" aria-label="Instagram"
+            target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+            </svg>
+          </a>
+          <a href="https://www.facebook.com/farmaciaverosalvador" class="header__social-link" aria-label="Facebook"
+            target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+            </svg>
+          </a>
+        </div>
+        <span class="header__phone">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.27-.27.67-.36 1-.24 1.1.37 2.3.57 3.6.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1C10.6 21 3 13.4 3 4c0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02L6.6 10.8z" />
+          </svg>
+          +34 976 753 724
+        </span>
+      </div>
+
+      <button class="header__hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false"
+        aria-controls="mainNav">
+        <span class="header__hamburger-line" aria-hidden="true"></span>
+        <span class="header__hamburger-line" aria-hidden="true"></span>
+        <span class="header__hamburger-line" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+
+  <!-- ════════════════════════════════════════
+       HERO DE PÁGINA
+       ════════════════════════════════════════ -->
+  <section class="page-hero page-hero--slim" aria-label="Nuestro Equipo">
+    <div class="container page-hero__container">
+      <h1 class="page-hero__title">Nuestro Equipo</h1>
+    </div>
+  </section>
+
+
+  <!-- ════════════════════════════════════════
+       EQUIPO
+       ════════════════════════════════════════ -->
+  <section class="section" style="background: var(--color-bg-section);">
+    <div class="container">
+
+      <div class="section__header animate-fade-up" style="margin-bottom: var(--space-12);">
+        <h2 class="section__title">Conoce a quienes<br><span class="highlight">cuidan de ti</span></h2>
+        <p class="section__subtitle">
+          Cada miembro de nuestro equipo aporta experiencia única, formación especializada
+          y un trato cercano que nos distingue.
+        </p>
+      </div>
+
+      <div class="team-grid">
+
+        <!-- Verónica -->
+        <article class="team-card animate-fade-up">
+          <div class="team-card__avatar" style="background: linear-gradient(135deg, #006B3F 0%, #004A2D 100%);">
+            <div class="team-card__avatar-pattern" aria-hidden="true"></div>
+            <div class="team-card__avatar-ring" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" />
+              </svg>
+            </div>
+          </div>
+          <div class="team-card__content">
+            <span class="team-card__role">Farmacéutica Titular · Propietaria</span>
+            <h2 class="team-card__name">Verónica Salvador</h2>
+            <p class="team-card__university">Universidad San Jorge de Zaragoza</p>
+            <p class="team-card__bio">
+              Graduada en Farmacia en junio de 2019, Verónica lleva la salud en el ADN. Tras varios
+              años de experiencia como farmacéutica adjunta en distintas farmacias de Zaragoza, el
+              7 de marzo de 2023 hizo realidad su sueño: abrir su propia farmacia con una filosofía
+              clara, la atención cercana y personalizada a cada paciente.
+            </p>
+          </div>
+        </article>
+
+        <!-- Anabel -->
+        <article class="team-card animate-fade-up">
+          <div class="team-card__avatar" style="background: linear-gradient(135deg, #00796B 0%, #004D40 100%);">
+            <div class="team-card__avatar-pattern" aria-hidden="true"></div>
+            <div class="team-card__avatar-ring" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" />
+              </svg>
+            </div>
+          </div>
+          <div class="team-card__content">
+            <span class="team-card__role">Farmacéutica Adjunta</span>
+            <h2 class="team-card__name">Anabel</h2>
+            <p class="team-card__university">Universidad de Valencia</p>
+            <p class="team-card__bio">
+              Aragonesa de pura cepa, Anabel cursó su carrera en Valencia y regresó a sus raíces
+              para desarrollar una dilatada trayectoria profesional. Durante 7 años gestionó
+              farmacias rurales en localidades como Cetina y Ariza, una experiencia que le otorga
+              una visión completa y una enorme capacidad resolutiva. Lleva 6 años de vuelta en
+              la capital y forma parte fundamental de nuestro equipo.
+            </p>
+          </div>
+        </article>
+
+        <!-- Sofía -->
+        <article class="team-card animate-fade-up">
+          <div class="team-card__avatar" style="background: linear-gradient(135deg, #1565C0 0%, #0D47A1 100%);">
+            <div class="team-card__avatar-pattern" aria-hidden="true"></div>
+            <div class="team-card__avatar-ring" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" />
+              </svg>
+            </div>
+          </div>
+          <div class="team-card__content">
+            <span class="team-card__role">Auxiliar de Farmacia</span>
+            <h2 class="team-card__name">Sofía</h2>
+            <p class="team-card__university">Técnica en Farmacia y Parafarmacia</p>
+            <p class="team-card__bio">
+              Con una empatía natural y una gran capacidad para resolver cualquier situación,
+              Sofía es la cara más cercana de nuestra farmacia. Tras 2,5 años en la sección de
+              dermocosmética de El Corte Inglés, se incorporó al sector farmacéutico en julio de
+              2018, aportando un conocimiento especializado en cosmética y cuidado de la piel
+              que complementa perfectamente al equipo.
+            </p>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Bloque de valores -->
+      <div class="team-values-block animate-fade-up">
+        <h2 class="team-values-block__title">Nuestra filosofía de trabajo</h2>
+        <p class="team-values-block__subtitle">
+          Cada día nos guiamos por cuatro pilares que definen cómo entendemos la farmacia
+          y la atención a las personas.
+        </p>
+        <div class="team-values-block__grid">
+          <div class="team-values-item">
+            <div class="team-values-item__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+              </svg>
+            </div>
+            <span class="team-values-item__title">Vocación</span>
+            <span class="team-values-item__text">La salud es nuestra pasión, no solo nuestra profesión.</span>
+          </div>
+          <div class="team-values-item">
+            <div class="team-values-item__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z" />
+              </svg>
+            </div>
+            <span class="team-values-item__title">Formación continua</span>
+            <span class="team-values-item__text">Actualizamos nuestros conocimientos de forma constante.</span>
+          </div>
+          <div class="team-values-item">
+            <div class="team-values-item__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z" />
+              </svg>
+            </div>
+            <span class="team-values-item__title">Trato cercano</span>
+            <span class="team-values-item__text">Te conocemos y nos adaptamos a tus necesidades reales.</span>
+          </div>
+          <div class="team-values-item">
+            <div class="team-values-item__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z" />
+              </svg>
+            </div>
+            <span class="team-values-item__title">Confianza</span>
+            <span class="team-values-item__text">Más de 15 años de experiencia acumulada respaldan cada consejo.</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ════════════════════════════════════════
+       FOOTER
+       ════════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer__main">
+      <div class="container footer__grid">
+        <div class="footer__brand">
+          <div class="footer__logo">
+            <img src="images/LogoFarmaciaVero.png" alt="Farmacia Vero Salvador" class="footer__logo-img">
+          </div>
+          <p class="footer__desc">Tu farmacia de confianza en Zaragoza desde 2023. Atención personalizada y productos de
+            calidad para toda la familia.</p>
+          <div class="footer__social">
+            <a href="https://www.instagram.com/farmaciaverosalvador" class="footer__social-link" aria-label="Instagram"
+              target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+              </svg>
+            </a>
+            <a href="https://www.facebook.com/farmaciaverosalvador" class="footer__social-link" aria-label="Facebook"
+              target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+        <nav aria-label="Navegación footer">
+          <h3 class="footer__col-title">Navegación</h3>
+          <ul class="footer__nav-list" role="list">
+            <li><a href="index.html" class="footer__nav-link">Inicio</a></li>
+            <li><a href="equipo.html" class="footer__nav-link">Nuestro Equipo</a></li>
+            <li><a href="servicios.html" class="footer__nav-link">Servicios</a></li>
+            <li><a href="blog.html" class="footer__nav-link">Blog</a></li>
+            <li><a href="index.html#galeria" class="footer__nav-link">Galería</a></li>
+            <li><a href="index.html#contacto" class="footer__nav-link">Contacto</a></li>
+            <li><a href="https://tienda.farmaciaverosalvador.com/" class="footer__nav-link" target="_blank"
+                rel="noopener noreferrer">Tienda Online ↗</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h3 class="footer__col-title">Servicios</h3>
+          <ul class="footer__nav-list" role="list">
+            <li><span class="footer__nav-link">Atención Farmacéutica</span></li>
+            <li><span class="footer__nav-link">Toma de Tensión</span></li>
+            <li><span class="footer__nav-link">Nutrición</span></li>
+            <li><span class="footer__nav-link">Báscula Infantil</span></li>
+            <li><span class="footer__nav-link">Fórmulas Magistrales</span></li>
+            <li><span class="footer__nav-link">Pendientes Hipoalergénicos</span></li>
+          </ul>
+        </div>
+        <address style="font-style:normal">
+          <h3 class="footer__col-title">Contacto</h3>
+          <div class="footer__contact-info">
+            <div class="footer__contact-item">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+              </svg>
+              <p>C/ Ejemplo 42, 50001 Zaragoza</p>
+            </div>
+            <div class="footer__contact-item">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.27-.27.67-.36 1-.24 1.1.37 2.3.57 3.6.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1C10.6 21 3 13.4 3 4c0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02L6.6 10.8z" />
+              </svg>
+              <p><a href="tel:+34976753724">+34 976 753 724</a></p>
+            </div>
+            <div class="footer__contact-item">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23L13 13.5V7z" />
+              </svg>
+              <p>Lun–Vie: 09:30–13:30 / 16:30–20:00<br>Sáb: 09:30–13:30</p>
+            </div>
+          </div>
+        </address>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p class="footer__copyright">&copy; <span id="currentYear">2024</span> Farmacia Vero Salvador. Todos los
+          derechos reservados.</p>
+        <nav class="footer__legal" aria-label="Enlaces legales">
+          <a href="#">Política de Privacidad</a>
+          <a href="#">Aviso Legal</a>
+          <a href="#">Cookies</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top" id="scrollTop" aria-label="Volver al inicio de la página">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6z" />
+    </svg>
+  </button>
+
+  <script src="js/navigation.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+  <script>document.getElementById('currentYear').textContent = new Date().getFullYear();</script>
+</body>
+
+</html>

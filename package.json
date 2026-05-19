@@ -1,0 +1,27 @@
+{
+  "name": "farmacia-vero-salvador-landing",
+  "version": "1.0.0",
+  "description": "Landing page profesional para Farmacia Vero Salvador - Zaragoza",
+  "main": "src/index.html",
+  "scripts": {
+    "dev": "live-server src --port=3000 --open=index.html",
+    "build": "node scripts/build.js",
+    "watch": "npm-run-all --parallel watch:css watch:js",
+    "watch:css": "chokidar \"src/css/**/*.css\" -c \"node scripts/build.js css\"",
+    "watch:js": "chokidar \"src/js/**/*.js\" -c \"node scripts/build.js js\""
+  },
+  "keywords": [
+    "farmacia",
+    "landing-page",
+    "vanilla-js",
+    "zaragoza",
+    "salud"
+  ],
+  "author": "David Azpiarre",
+  "license": "MIT",
+  "devDependencies": {
+    "chokidar-cli": "^3.0.0",
+    "live-server": "^1.2.2",
+    "npm-run-all": "^4.1.5"
+  }
+}

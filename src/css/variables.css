@@ -1,0 +1,139 @@
+/* ============================================
+   VARIABLES CSS — Farmacia Vero Salvador
+   Paleta principal: Rosa Oscuro · Acento verde sutil
+   ============================================ */
+
+:root {
+
+  /* ── COLORES PRIMARIOS (Rosa Oscuro) ── */
+  --color-primary:       #8B1A4A;   /* Rosa oscuro principal */
+  --color-primary-dark:  #6D1238;   /* Rosa muy oscuro - hover y fondos */
+  --color-primary-light: #B02860;   /* Rosa más claro - estados activos */
+  --color-primary-pale:  #F7ECF2;   /* Rosa muy pálido - fondos suaves */
+
+  /* ── ACENTO VERDE (solo toque sutil) ── */
+  --color-accent:        #2A7D50;   /* Verde muted - toques decorativos */
+  --color-accent-dark:   #1E5E3A;   /* Verde oscuro */
+  --color-accent-light:  #EAF4EE;   /* Verde muy pálido - fondos */
+
+  /* ── COLORES NEUTROS ── */
+  --color-white:         #FFFFFF;
+  --color-off-white:     #FDF8FA;   /* Blanco con toque rosa muy suave */
+  --color-bg-section:    #FAF5F7;   /* Fondo de secciones alternadas */
+  --color-bg-dark:       #1A0E14;   /* Fondo oscuro (footer) */
+  --color-bg-darker:     #110810;   /* Footer bottom */
+
+  /* ── ESCALA DE GRISES ── */
+  --color-gray-100: #F8F9FA;
+  --color-gray-200: #E9ECEF;
+  --color-gray-300: #DEE2E6;
+  --color-gray-400: #CED4DA;
+  --color-gray-500: #ADB5BD;
+  --color-gray-600: #6C757D;
+  --color-gray-700: #495057;
+  --color-gray-800: #343A40;
+  --color-gray-900: #212529;
+
+  /* ── TEXTOS ── */
+  --color-text-primary:   #1A1218;  /* Casi negro, toque cálido */
+  --color-text-secondary: #4A3844;  /* Gris cálido */
+  --color-text-muted:     #7A6870;  /* Texto desenfatizado */
+  --color-text-white:     #FFFFFF;
+  --color-text-light:     #C0B0B8;  /* Texto sobre fondos oscuros */
+
+  /* ── ESTADOS ── */
+  --color-success:  #27AE60;
+  --color-error:    #E74C3C;
+  --color-warning:  #F39C12;
+  --color-info:     #3498DB;
+
+  /* ─────────────────────────────────────── */
+
+  /* ── TIPOGRAFÍA ── */
+  --font-heading: 'Poppins', 'Segoe UI', system-ui, sans-serif;
+  --font-body:    'Open Sans', 'Segoe UI', system-ui, sans-serif;
+
+  --font-size-xs:   0.75rem;    /* 12px */
+  --font-size-sm:   0.875rem;   /* 14px */
+  --font-size-base: 1rem;       /* 16px */
+  --font-size-md:   1.125rem;   /* 18px */
+  --font-size-lg:   1.25rem;    /* 20px */
+  --font-size-xl:   1.5rem;     /* 24px */
+  --font-size-2xl:  1.875rem;   /* 30px */
+  --font-size-3xl:  2.25rem;    /* 36px */
+  --font-size-4xl:  3rem;       /* 48px */
+  --font-size-5xl:  3.75rem;    /* 60px */
+
+  --font-weight-light:    300;
+  --font-weight-regular:  400;
+  --font-weight-medium:   500;
+  --font-weight-semibold: 600;
+  --font-weight-bold:     700;
+
+  --line-height-tight:  1.2;
+  --line-height-normal: 1.5;
+  --line-height-loose:  1.8;
+
+  --letter-spacing-tight: -0.02em;
+  --letter-spacing-normal: 0;
+  --letter-spacing-wide:   0.05em;
+  --letter-spacing-wider:  0.1em;
+
+  /* ── ESPACIADO (base 8px) ── */
+  --space-1:  0.25rem;   /* 4px */
+  --space-2:  0.5rem;    /* 8px */
+  --space-3:  0.75rem;   /* 12px */
+  --space-4:  1rem;      /* 16px */
+  --space-5:  1.25rem;   /* 20px */
+  --space-6:  1.5rem;    /* 24px */
+  --space-8:  2rem;      /* 32px */
+  --space-10: 2.5rem;    /* 40px */
+  --space-12: 3rem;      /* 48px */
+  --space-16: 4rem;      /* 64px */
+  --space-20: 5rem;      /* 80px */
+  --space-24: 6rem;      /* 96px */
+  --space-32: 8rem;      /* 128px */
+
+  /* ── LAYOUT ── */
+  --container-max:    1280px;
+  --container-narrow: 960px;
+  --container-wide:   1440px;
+  --container-px:     1.5rem;
+
+  /* ── BORDES ── */
+  --radius-sm:   4px;
+  --radius-md:   8px;
+  --radius-lg:   12px;
+  --radius-xl:   20px;
+  --radius-2xl:  32px;
+  --radius-full: 9999px;
+
+  /* ── SOMBRAS (tono rosa) ── */
+  --shadow-sm:  0 1px 3px rgba(139, 26, 74, 0.07),
+                0 1px 2px rgba(139, 26, 74, 0.03);
+  --shadow-md:  0 4px 16px rgba(139, 26, 74, 0.09),
+                0 2px 6px  rgba(139, 26, 74, 0.05);
+  --shadow-lg:  0 10px 40px rgba(139, 26, 74, 0.12),
+                0 4px 12px  rgba(139, 26, 74, 0.07);
+  --shadow-xl:  0 20px 60px rgba(139, 26, 74, 0.15),
+                0 8px 24px  rgba(139, 26, 74, 0.09);
+  --shadow-card: 0 4px 24px rgba(26, 14, 20, 0.07);
+
+  /* ── TRANSICIONES ── */
+  --transition-fast:   150ms ease;
+  --transition-base:   300ms ease;
+  --transition-slow:   500ms ease;
+  --transition-bounce: 300ms cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* ── Z-INDEX ── */
+  --z-base:    1;
+  --z-above:   10;
+  --z-nav:     100;
+  --z-overlay: 200;
+  --z-modal:   300;
+  --z-top:     400;
+
+  /* ── HEADER ── */
+  --header-height:        72px;
+  --header-height-mobile: 60px;
+}

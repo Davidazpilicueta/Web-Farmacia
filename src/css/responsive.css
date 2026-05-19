@@ -1,0 +1,453 @@
+/* ============================================
+   RESPONSIVE CSS — Farmacia Vero Salvador
+   Mobile First: mobile → tablet → desktop
+   Breakpoints: 768px (tablet) | 1024px (desktop)
+   ============================================ */
+
+/* ─── TABLET ANCHO (≤ 1199px) ────────────── */
+
+@media (max-width: 1199px) {
+  .services__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .footer__grid {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-10);
+  }
+}
+
+/* ─── TABLET (≤ 1024px) ──────────────────── */
+
+@media (max-width: 1024px) {
+
+  /* Header — ocultar teléfono */
+  .header__phone {
+    display: none;
+  }
+
+  /* ── Menú hamburguesa: panel lateral ── */
+  .header__nav {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    bottom: 0;
+    width: min(320px, 85vw);
+    background: var(--color-white);
+    box-shadow: var(--shadow-xl);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: var(--space-8);
+    transition: right 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    z-index: calc(var(--z-nav) - 1);
+  }
+
+  .header__nav.open {
+    right: 0;
+  }
+
+  /* Overlay detrás del menú */
+  .header__nav::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    right: 100%;
+    background: rgba(0, 0, 0, 0.45);
+    backdrop-filter: blur(2px);
+    opacity: 0;
+    transition: opacity 0.4s ease, right 0s 0.4s;
+    pointer-events: none;
+  }
+
+  .header__nav.open::before {
+    right: min(320px, 85vw);
+    opacity: 1;
+    transition: opacity 0.4s ease;
+    pointer-events: auto;
+  }
+
+  .header__nav-list {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-2);
+    width: 100%;
+  }
+
+  /* ── FIX PRINCIPAL: texto del menú siempre oscuro sobre fondo blanco ── */
+  /* Usando .header__nav.open para mayor especificidad y garantizar la visibilidad */
+  .header__nav .header__nav-link {
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-text-primary) !important;
+    padding: var(--space-3) var(--space-4);
+    width: 100%;
+    border-radius: var(--radius-md);
+    background-color: transparent;
+  }
+
+  .header__nav .header__nav-link:hover,
+  .header__nav .header__nav-link.active {
+    background-color: var(--color-primary-pale) !important;
+    color: var(--color-primary) !important;
+  }
+
+  .header__nav .header__nav-link::after {
+    display: none;
+  }
+
+  /* Botón tienda en menú móvil */
+  .header__nav .header__nav-link--shop {
+    background-color: var(--color-accent) !important;
+    color: var(--color-bg-dark) !important;
+    margin-top: var(--space-3);
+  }
+
+  /* ── Hamburguesa visible ── */
+  .header__hamburger {
+    display: flex;
+  }
+
+  /* ── Hero ── */
+  .hero__container {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto;
+    text-align: center;
+    padding-block: var(--space-16);
+    gap: var(--space-10);
+  }
+
+  .hero__content {
+    grid-column: 1;
+    grid-row: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero__subtitle {
+    max-width: none;
+  }
+
+  .hero__visual {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .hero__cross-container {
+    width: 360px;
+    height: 360px;
+  }
+
+  .hero__float-card--1,
+  .hero__float-card--2,
+  .hero__float-card--3 {
+    display: none;
+  }
+
+  .hero__stats {
+    grid-column: 1;
+    grid-row: 3;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: var(--space-6);
+  }
+
+  /* ── About ── */
+  .about__container {
+    grid-template-columns: 1fr;
+    gap: var(--space-10);
+  }
+
+  .about__content {
+    padding-left: 0;
+  }
+
+  .about__content .section__label,
+  .about__content .section__title {
+    text-align: center;
+  }
+
+  .about__values {
+    justify-content: center;
+  }
+
+  .about__content .btn {
+    display: flex;
+    margin-inline: auto;
+    width: fit-content;
+  }
+
+  .about__text {
+    text-align: center;
+  }
+
+  /* ── Services ── */
+  .services__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* ── Gallery ── */
+  .gallery__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .gallery__item:nth-child(1),
+  .gallery__item:nth-child(5) {
+    grid-column: span 1;
+    aspect-ratio: 4 / 3;
+  }
+
+  /* ── Contact ── */
+  .contact__container {
+    grid-template-columns: 1fr;
+    gap: var(--space-10);
+  }
+
+  .contact__info .section__label,
+  .contact__info .section__title {
+    text-align: center;
+  }
+
+  .contact__details {
+    max-width: 480px;
+    margin-inline: auto;
+  }
+
+  .contact__social {
+    justify-content: center;
+  }
+
+  /* ── Footer ── */
+  .footer__grid {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-8);
+  }
+
+  /* ── Páginas internas ── */
+  .team-grid          { grid-template-columns: repeat(2, 1fr); }
+  .team-values-block__grid { grid-template-columns: repeat(2, 1fr); }
+  .service-detail     { grid-template-columns: 1fr; gap: var(--space-8); }
+  .service-detail--reverse .service-detail__content { order: 0; }
+  .blog-grid          { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* ─── MOBILE (≤ 768px) ───────────────────── */
+
+@media (max-width: 768px) {
+  :root {
+    --container-px: 1rem;
+    --space-24: 4rem;
+    --space-20: 3.5rem;
+    --space-16: 3rem;
+  }
+
+  /* ── Header ── */
+  .header {
+    height: var(--header-height-mobile);
+  }
+
+  .header.scrolled {
+    height: 54px;
+  }
+
+  .header__social-links {
+    display: none;
+  }
+
+  .hero {
+    padding-top: var(--header-height-mobile);
+  }
+
+  /* ── Hero ── */
+  .hero__container {
+    padding-block: var(--space-12);
+    gap: var(--space-8);
+  }
+
+  .hero__title {
+    font-size: clamp(var(--font-size-2xl), 8vw, var(--font-size-3xl));
+  }
+
+  .hero__cta {
+    justify-content: center;
+    gap: var(--space-3);
+    flex-wrap: wrap;
+  }
+
+  /* Post-it en hero: más pequeño en móvil */
+  .hero__cta > div[style] {
+    transform: rotate(-1.5deg) !important;
+    max-width: 130px !important;
+    font-size: 11px !important;
+    padding: 8px 10px !important;
+  }
+
+  .hero__cross-container {
+    width: 300px;
+    height: 300px;
+  }
+
+  .hero__stats {
+    gap: var(--space-5);
+  }
+
+  .hero__stat {
+    text-align: center;
+    flex: 1;
+    min-width: 70px;
+  }
+
+  .hero__stat-number {
+    font-size: var(--font-size-2xl);
+  }
+
+  /* ── About ── */
+  .about__img-placeholder,
+  .about__img {
+    height: 280px;
+  }
+
+  .about__values {
+    grid-template-columns: 1fr;
+  }
+
+  /* ── Services ── */
+  .services__grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* ── Gallery ── */
+  .gallery__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-3);
+  }
+
+  .gallery__item:nth-child(1),
+  .gallery__item:nth-child(5) {
+    grid-column: span 2;
+  }
+
+  /* ── Contact ── */
+  .contact__form-wrapper {
+    padding: var(--space-5);
+  }
+
+  .contact__map {
+    height: 260px;
+  }
+
+  /* ── Footer ── */
+  .footer__grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+  }
+
+  .footer__desc {
+    max-width: 100%;
+  }
+
+  .footer__bottom-inner {
+    flex-direction: column;
+    text-align: center;
+    gap: var(--space-3);
+  }
+
+  .footer__legal {
+    gap: var(--space-4);
+  }
+
+  /* ── Section ── */
+  .section__header {
+    margin-bottom: var(--space-8);
+  }
+
+  /* ── Scroll top ── */
+  .scroll-top {
+    bottom: var(--space-5);
+    right: var(--space-5);
+    width: 42px;
+    height: 42px;
+  }
+
+  /* ── Gallery modal ── */
+  .gallery-modal__prev { left: var(--space-3); }
+  .gallery-modal__next { right: var(--space-3); }
+
+  /* ── Páginas internas ── */
+  .team-grid          { grid-template-columns: 1fr; }
+  .team-values-block  { padding: var(--space-8); }
+  .team-values-block__grid { grid-template-columns: repeat(2, 1fr); gap: var(--space-5); }
+  .blog-grid          { grid-template-columns: 1fr; }
+  .blog-newsletter__form { flex-direction: column; }
+  .service-cta-block  { padding: var(--space-8); }
+}
+
+/* ─── SMALL MOBILE (≤ 480px) ─────────────── */
+
+@media (max-width: 480px) {
+
+  /* Hero: CTA en columna */
+  .hero__cta {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+  }
+
+  .hero__cta .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  /* Post-it: ancho completo en pantallas muy pequeñas */
+  .hero__cta > div[style] {
+    width: 100% !important;
+    max-width: 100% !important;
+    transform: none !important;
+    text-align: center !important;
+  }
+
+  /* Hero circle más pequeño */
+  .hero__cross-container {
+    width: 260px;
+    height: 260px;
+  }
+
+  /* Gallery: 1 columna */
+  .gallery__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery__item:nth-child(1),
+  .gallery__item:nth-child(5) {
+    grid-column: span 1;
+  }
+
+  /* Footer legal: columna */
+  .footer__legal {
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-2);
+  }
+
+  .contact__map {
+    margin-top: var(--space-8);
+  }
+
+  /* Reducir padding sección contacto */
+  .contact__form-wrapper {
+    padding: var(--space-4);
+  }
+}
+
+/* ─── LARGE DESKTOP (≥ 1400px) ──────────── */
+
+@media (min-width: 1400px) {
+  :root {
+    --container-max: 1360px;
+  }
+
+  .services__grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
