@@ -96,11 +96,17 @@
     display: none;
   }
 
-  /* Botón tienda en menú móvil */
+  /* Botón tienda en menú móvil — siempre rosa */
   .header__nav .header__nav-link--shop {
-    background-color: var(--color-accent) !important;
-    color: var(--color-bg-dark) !important;
+    background-color: var(--color-primary) !important;
+    color: var(--color-white) !important;
+    border-color: var(--color-primary) !important;
     margin-top: var(--space-3);
+  }
+
+  .header__nav .header__nav-link--shop:hover {
+    background-color: var(--color-primary-dark) !important;
+    border-color: var(--color-primary-dark) !important;
   }
 
   /* ── Hamburguesa visible ── */

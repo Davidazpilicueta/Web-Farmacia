@@ -2822,12 +2822,41 @@ body {
 }
 
 @media (max-width: 768px) {
-  .hero__cross-container { width: 300px; height: 300px; }
-  .hero__cross-content   { width: 210px; }
-  .hero__circle-logo     { width: 170px; }
+  /* Cambia el círculo a tarjeta redondeada para que quepa todo el contenido */
+  .hero__cross-container {
+    width: min(320px, 92vw);
+    height: auto;
+    padding: 28px 20px;
+  }
+
+  .hero__cross-bg {
+    border-radius: 20px;
+    animation: none;
+  }
+
+  .hero__cross-ring {
+    display: none;
+  }
+
+  .hero__cross-content {
+    width: 100%;
+    gap: var(--space-2);
+    padding-block: 0;
+  }
+
+  .hero__circle-logo     { width: 140px; }
   .hero__circle-address  { font-size: var(--font-size-xs); }
   .hero__cross-content .hero__schedule-day,
   .hero__cross-content .hero__schedule-hours { font-size: var(--font-size-xs); }
+}
+
+@media (max-width: 480px) {
+  .hero__cross-container {
+    width: min(300px, 94vw);
+    padding: 22px 16px;
+  }
+
+  .hero__circle-logo { width: 120px; }
 }
 
 .hero__schedule {
